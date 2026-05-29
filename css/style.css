@@ -16,6 +16,11 @@ html{  font-size: 15px; color-scheme: dark;
      --dark30:#474752;
      --black:#000;
      --white:#fff;
+     --gray40:#62646C;
+     --gray50:#797C86;
+     --gray70:#AFB0B6;
+     --gray80:#CACACE;
+     --purple90:#D6D0FB;
 }
 
 body{ font: 16px "Manrope", sans-serif;}
@@ -47,20 +52,34 @@ body{ font: 16px "Manrope", sans-serif;}
 
 
 /* layout */
-header{ background: var(--dark03); color: #fff; height: 89px; border-bottom: 2px solid var(--dark12);}
+header{ background: var(--dark03); color: #fff; border-bottom: 2px solid var(--dark12);}
 header h1{ line-height: 89px;}
 header h1 a{ color: inherit;}
-.contact{ width: 118px; height: 49px; border-radius: 8px; color: var(--white); border: 1px solid #000; 
-     background: var(--dark12);
-     /* background: linear-gradient(159deg, #2F2F37 28%, #2F2F3700 100%); position: relative; z-index: 0; */
- }
-/* .contact::before{ content: ""; position: absolute; left: 1px; top: 1px; right: 0; bottom: 0; background: var(--dark12); z-index: -1; border-radius: 8px; } */
-
+.contact{ width: 118px; height: 49px; border-radius: 8px; color: var(--white); border: 1px solid #000; background: var(--dark12);}
 nav{ margin-top: 20px; border: solid var(--dark12); border-width: 1px 1px 0 1px; border-radius: 10px 10px 0 0;}
 nav li:not(:first-child){ border-left: 1px solid var(--dark12); }
 nav a{ display: block; font-size: 14px; font-weight: 500; line-height: 69px; padding-inline: 40px; color: inherit;}
 .navbar{ display: none; width: 60px; height: 49px; border-radius: 8px; color: var(--white); border: 1px solid #000; background: var(--dark12); font-size: 20px;}
 
+
+.wrap-2{ background: url(../img/wrap-2.svg) no-repeat center/contain var(--dark03); color: #fff; padding: 72.5px 0; }
+.wrap-2 .name p{ font-size: 18px; font-weight: 500; color: var(--gray40); }
+.wrap-2 .name h2{ font-size: 60px; font-weight: 600; text-transform: uppercase; }
+.wrap-2 .caption p{ font-size: 48px; font-weight: 600; text-transform: uppercase; }
+
+
+.wrap-3{  background: var(--dark06); color: #fff; padding: 20.5px 0; font-size: 14px; line-height: 1.5; text-transform: uppercase;}
+.wrap-3 ul{ gap: 52px; justify-content: center; overflow: auto; }
+.wrap-3 ul li{ position: relative;}
+.wrap-3 ul li:not(:first-child)::before{ content: url(../img/sep.svg); position: absolute; left: -43px; top: -5px; }
+.wrap-3 ul li a{ color: var(--purple90); white-space: nowrap;}
+
+
+.wrap-4{  background: var(--dark03); color: #fff; text-align: center; }
+
+.wrap-5{ margin: 150px 0;}
+
+.wrap-6{ margin: 150px 0;}
 
 
 
@@ -70,7 +89,8 @@ nav a{ display: block; font-size: 14px; font-weight: 500; line-height: 69px; pad
 
 
 @media screen and (max-width:980px){
-nav a{ padding-inline: 20px;}
+     nav a{ padding-inline: 20px;}
+     .wrap-2 .flex{ flex-flow: column; gap: 3rem;}
 }
 
 
